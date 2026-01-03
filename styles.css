@@ -1,0 +1,103 @@
+@font-face {
+  font-family: "NorseBold";
+  src: url(font/Norsebold.woff2);
+  font-display: swap;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  font-family: Georgia, "Times New Roman", Times, serif;
+}
+
+body {
+  background-color: #f6f6f6;
+}
+
+.container {
+  display: flex;
+}
+
+.img-container {
+  display: flex;
+  align-items: center;
+}
+
+.background {
+  height: 100vh;
+}
+
+.odin-container {
+  z-index: 2;
+  position: absolute;
+  background-color: rgba(0, 0, 0, 0.4);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.odin-container p {
+  font-family: "NorseBold";
+  font-size: 55px;
+  color: white;
+}
+
+.odin {
+  width: 25%;
+}
+
+.form-container {
+  display: flex;
+  flex-direction: column;
+  width: 100vw;
+  justify-content: center;
+  margin-top: -20px;
+}
+
+form {
+  background-color: white;
+  box-shadow: 5px 5px 5px 5px gray;
+}
+
+.row {
+  display: flex;
+  padding: 20px;
+}
+
+.input input,
+.input label {
+  display: block;
+  margin-bottom: 5px;
+}
+
+input {
+  border: 1px solid rgba(60, 60, 60, 0.4);
+  padding: 10px;
+  margin-right: 50px;
+}
+
+input:focus {
+  border: 1px solid black;
+}
+
+.header {
+  font-weight: 800;
+  font-size: 48px;
+  margin-bottom: 10px;
+}
+
+.buttons {
+  margin: 25px;
+}
+
+button {
+  padding: 15px;
+  padding-right: 25px;
+  padding-left: 25px;
+  font-family: "NorseBold";
+  font-size: 24px;
+  background-color: #e4eb9c;
+  border: 0;
+  border-radius: 10px;
+  margin-bottom: 20px;
+}
